@@ -7,6 +7,6 @@
 
 ***
 
-_installation help_
+_installation [help](https://github.com/sanchitsamuel/AddressBook/wiki/Installation)_
 
 _older version are not uploaded on git yet._
