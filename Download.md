@@ -1,6 +1,9 @@
 ## Downlaods
 
-1. [version 2.0.0](http://ge.tt/4buEhXQ2/v/0?c)
+1. Address book ver 2.0
+
+    * [Windows (x86)]( http://ge.tt/4buEhXQ2/v/0 )
+    * [Linux]( http://ge.tt/1ea9MbQ2/v/0 )
 
 
 
