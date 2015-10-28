@@ -15,7 +15,8 @@ Address book is a minimal PIM(personal information manager). This software is wr
     |     -o []: prints all the contacts with the specified field format in the lexical order
     |     -s []: searches and prints the contact info of the input name
     |---command: 'new': creates a new contact entry
-    |---command: 'edit []': edits the contact with the given name
+    |---command: 'edit []': edits the given contact
+    |---command: 'delete []': deletes the given contact
     |---command: 'field': lists all the fields with their core names to their visible names
     |   options:
     |     -n   : adds new field to the database
